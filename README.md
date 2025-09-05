@@ -1,2 +1,1 @@
-The Appian ACD101 exam is a comprehensive assessment designed to evaluate your understanding of various topics related to Appian, a leading low-code platform for process automation and intelligent document processing. This exam covers a wide range of subjects, including process modeling and automation, user interface design, data management, and integration with external systems. You'll delve into the core principles of process automation, learning how to create efficient and [effective workflows](https://www.certboosters.com/exam/appian/acd101) using Appian's powerful tools. Additionally, you'll explore the platform's capabilities for managing and manipulating data, ensuring that your processes are well-informed and accurate. 
-
+x   x
